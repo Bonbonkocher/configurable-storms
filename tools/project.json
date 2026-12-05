@@ -4,7 +4,7 @@
     "modFolder":  "mod",
     "version":  {
                     "versionGame":  "0.2.6429.27802",
-                    "versionProjekt":  "2.0.1"
+                    "versionProjekt":  "2.0.2"
                 },
     "steam":  {
                   "enabled":  true,
