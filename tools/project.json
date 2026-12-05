@@ -1,0 +1,24 @@
+{
+    "projectName":  "configurable-storms",
+    "modType":  "csharp-mod",
+    "modFolder":  "mod",
+    "version":  {
+                    "versionGame":  "0.2.6429.27802",
+                    "versionProjekt":  "2.0.1"
+                },
+    "steam":  {
+                  "enabled":  true,
+                  "steamName":  "ConfigurableStorms",
+                  "login":  "Bonbonkocher",
+                  "appId":  "544550",
+                  "workshopId":  "0"
+              },
+    "zips":  {
+                 "buildModZip":  true,
+                 "buildGameOverrideZip":  false
+             },
+    "csharp":  {
+                   "enabled":  true,
+                   "csprojPath":  "src/configurable-storms.csproj"
+               }
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>Configurable Storms (Revived)</Name>
+  <Author>Bonbonkocher (Original by daniellovell)</Author>
+  <Version>1.2.0</Version>
+  <Description>Allows full configuration of in-game weather and storm parameters via BepInEx configuration file.
+
+Features:
+- Enable or disable weather completely
+- Configure first-storm grace period on new saves (in game days)
+- Configure storm cooldown (min/max days between storms)
+- Configure storm duration (min/max seconds, or keep planet defaults)
+- Adjust storm wind strength
+- Adjust player movement speed multiplier during storms
+- Adjust storm damage multiplier on loose items (DynamicThings)
+
+Config file location:
+Stationeers\BepInEx\config\ConfigurableStorms.cfg (generated after first launch)
+
+Credits:
+Revived and updated for modern Stationeers builds by Bonbonkocher.
+Originally created by daniellovell: https://github.com/daniellovell/configurable-storms
+
+Source Code:
+https://github.com/Bonbonkocher/configurable-storms</Description>
+  <WorkshopHandle>0</WorkshopHandle>
+  <Tags>
+    <Tag>BepInEx</Tag>
+    <Tag>StationeersLaunchPad</Tag>
+    <Tag>Weather</Tag>
+    <Tag>Storms</Tag>
+    <Tag>Config</Tag>
+  </Tags>
+</ModMetadata>
