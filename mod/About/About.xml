@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetadata xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <Name>Configurable Storms (Revived)</Name>
+  <Name>ConfigurableStorms</Name>
   <Author>Bonbonkocher (Original by daniellovell)</Author>
-  <Version>1.2.0</Version>
+  <Version>0.2.6429.27802_2.0.1</Version>
   <Description>Allows full configuration of in-game weather and storm parameters via BepInEx configuration file.
 
 Features:

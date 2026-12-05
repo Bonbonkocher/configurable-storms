@@ -33,4 +33,8 @@
       <Private>false</Private>
     </Reference>
   </ItemGroup>
+  
+  <Target Name="CopyToRoot" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ProjectDir)..\mod" />
+  </Target>
 </Project>
